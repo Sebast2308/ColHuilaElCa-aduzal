@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestros Productos | Panela</title>
+
+  <style>
+    /* 🌿 Estilos generales */
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background-color: #f5f2e7;
+      color: #333;
+      margin: 0;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    h1, h2 {
+      color: #7b4f28;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    h2::after {
+      content: "";
+      display: block;
+      width: 80px;
+      height: 4px;
+      background-color: #c69c6d;
+      margin: 0.5rem auto 2rem auto;
+      border-radius: 5px;
+    }
+
+    /* 🧃 Contenedor de productos */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      justify-items: center;
+      padding: 2rem 0;
+      width: 100%;
+    }
+
+    /* 📦 Tarjetas de producto */
+    .card {
+      background: white;
+      border-radius: 14px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      width: 100%;
+      max-width: 300px;
+    }
+
+    .card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-bottom: 4px solid #c69c6d;
+    }
+
+    .card h3 {
+      margin: 1rem 0 0.5rem;
+      color: #5a3c1a;
+      font-size: 1.3rem;
+    }
+
+    .card p {
+      padding: 0 1rem;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .price {
+      font-size: 1.2rem;
+      color: #7b4f28;
+      font-weight: bold;
+      margin: 0.8rem 0;
+    }
+
+    /* 🛒 Botón */
+    .btn {
+      background: #c69c6d;
+      color: white;
+      padding: 0.6rem 1.3rem;
+      border-radius: 6px;
+      text-decoration: none;
+      display: inline-block;
+      margin-bottom: 1rem;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      background: #b68454;
+      transform: translateY(-3px);
+    }
+
+    /* 📱 Responsive */
+    @media (max-width: 600px) {
+      body { padding: 1rem; }
+      .card img { height: 180px; }
+      .card h3 { font-size: 1.1rem; }
+    }
+
+    footer {
+      margin-top: 3rem;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>Nuestros Productos</h2>
+
+  <div class="products">
+    <!-- Producto 1 -->
+    <div class="card">
+      <img src="panelaqueesunbloque.jpg" alt="Panela en bloque">
+      <h3>Panela en bloque</h3>
+      <p>Panela tradicional, 100% natural, en presentación sólida.</p>
+      <p class="price">$10,000</p>
+      <a class="btn" href="#">Comprar</a>
+    </div>
+
+    <!-- Producto 2 -->
+    <div class="card">
+      <img src="panelaqueespolvo.jpg" alt="Panela pulverizada">
+      <h3>Panela pulverizada</h3>
+      <p>Ideal para bebidas, postres y preparaciones rápidas.</p>
+      <p class="price">$7,000</p>
+      <a class="btn" href="#">Comprar</a>
+    </div>
+
+    <!-- Producto 3 -->
+    <div class="card">
+      <img src="cubitos.jpg" alt="Panelitas">
+      <h3>Panelitas</h3>
+      <p>Disfruta del aperitivo clásico de Colombia.</p>
+      <p class="price">$5,000</p>
+      <a class="btn" href="#">Comprar</a>
+    </div>
+
+    <!-- Producto 4 -->
+    <div class="card">
+      <img src="sumito.jpg" alt="Jugo de caña">
+      <h3>Jugo de caña</h3>
+      <p>Refresca tus energías con el sabor puro de la caña natural.</p>
+      <p class="price">$8,000</p>
+      <a class="btn" href="#">Comprar</a>
+    </div>
+  </div>
+
+  <footer>
+    <p><a class="btn" href="index.html">Volver al inicio</a></p>
+  </footer>
+</body>
+</html>
